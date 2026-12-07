@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/socializer/socializer.git
-  revision: a120c99d881bc82bf714e60695b5061f7ff781d8
+  revision: 1cb6066a3cb3f303924c15de07ab6607dcc7cd7c
   branch: main
   specs:
     socializer (0.1.13)
@@ -207,7 +207,7 @@ GEM
       logger
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.3.0)
+    image_processing (2.3.1)
     importmap-rails (2.2.3)
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
@@ -222,7 +222,7 @@ GEM
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
     json (3.2.0)
-    jwt (3.3.2)
+    jwt (3.4.0)
       base64
     kamal (2.12.0)
       activesupport (>= 7.0)
@@ -249,7 +249,7 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    mini_magick (5.4.0)
+    mini_magick (5.4.1)
       logger
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)

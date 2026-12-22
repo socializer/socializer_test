@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/socializer/socializer.git
-  revision: 2e59a533b7d1106757c028c1e1cdb7b58c577b90
+  revision: bf6b14d348c861e704c2570e795f8c5dd0764843
   branch: main
   specs:
     socializer (0.1.13)
@@ -170,7 +170,7 @@ GEM
       activesupport (>= 5.0)
       request_store (>= 1.0)
       ruby2_keywords
-    drb (2.3.0)
+    drb (2.3.1)
     ed25519 (1.4.0)
     elasticsearch-rails (8.0.1)
     erb (6.1.0)
@@ -184,7 +184,7 @@ GEM
     factory_bot_rails (6.5.1)
       factory_bot (~> 6.5)
       railties (>= 6.1.0)
-    faraday (2.16.0)
+    faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -221,7 +221,7 @@ GEM
     jbuilder (2.15.1)
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
-    json (3.3.1)
+    json (3.3.2)
     jwt (3.5.0)
       base64
     kamal (2.13.0)
@@ -432,7 +432,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
@@ -672,4 +672,4 @@ RUBY VERSION
   ruby 4.0.10
 
 BUNDLED WITH
-  4.1.2
+  4.1.3

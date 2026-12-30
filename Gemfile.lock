@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/socializer/socializer.git
-  revision: 9d3f37c764c93c728bb65afbcf83d58a361140b3
+  revision: ad6b858a3769199d6c78713a8ebdde25b63ed542
   branch: main
   specs:
     socializer (0.1.13)
@@ -155,7 +155,7 @@ GEM
     country_select (12.0.0)
       countries (~> 8.0)
     crass (1.0.10)
-    database_consistency (3.1.4)
+    database_consistency (3.1.5)
       activerecord (>= 3.2)
     date (3.7.1)
     debug (1.13.3)
@@ -222,7 +222,7 @@ GEM
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
     json (3.3.2)
-    jwt (3.5.0)
+    jwt (3.6.0)
       base64
     kamal (2.13.0)
       activesupport (>= 7.0)
@@ -251,7 +251,7 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    mini_magick (5.4.1)
+    mini_magick (5.4.2)
       logger
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
@@ -428,7 +428,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.4.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
@@ -437,18 +437,18 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.14.0)
+    regexp_parser (2.14.1)
     reline (0.8.0)
       io-console (~> 0.9)
     request_store (1.7.0)
       rack (>= 1.4)
     rexml (3.5.3)
-    rspec-core (3.13.7)
+    rspec-core (3.13.8)
       rspec-support (~> 3.13.0)
-    rspec-expectations (3.13.6)
+    rspec-expectations (3.13.7)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-mocks (3.13.9)
+    rspec-mocks (3.13.10)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
     rspec-rails (8.1.2)
@@ -459,7 +459,7 @@ GEM
       rspec-expectations (>= 3.13.0, < 5.0.0)
       rspec-mocks (>= 3.13.0, < 5.0.0)
       rspec-support (>= 3.13.0, < 5.0.0)
-    rspec-support (3.13.8)
+    rspec-support (3.13.9)
     rubocop (1.93.0)
       json (>= 2.3)
       language_server-protocol (~> 3.17.0.2)
@@ -512,7 +512,7 @@ GEM
       ffi (~> 1.12)
       logger
     ruby2_keywords (0.0.5)
-    rubyzip (3.9.0)
+    rubyzip (3.10.2)
     sass-rails (6.0.0)
       sassc-rails (~> 2.1, >= 2.1.1)
     sassc (2.4.0)
@@ -610,7 +610,7 @@ GEM
     websocket-extensions (0.3.0)
     xpath (3.2.0)
       nokogiri (~> 1.8)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux
